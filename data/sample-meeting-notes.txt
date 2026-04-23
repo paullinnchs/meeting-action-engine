@@ -1,0 +1,17 @@
+Customer onboarding meeting held on Tuesday afternoon.
+
+Main topics discussed:
+- onboarding delays due to missing customer inputs
+- inconsistent implementation handoff notes
+- lack of weekly communication updates
+- open issues sitting too long without escalation
+
+Agreements made:
+- send weekly status updates every Friday
+- create a standard onboarding handoff template
+- escalate issues older than 7 days
+
+Next steps:
+- Paul drafts status template by Friday
+- Jake reviews blockers by Wednesday
+- team pilots summary email process for 30 days
